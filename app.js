@@ -7,7 +7,7 @@ const hostname = window.location.hostname;
 const WS_URL =
   hostname === "localhost" || hostname === "127.0.0.1"
     ? "ws://localhost:8080"
-    : "wss://backend-fyg.up.railway.app";
+    : "wss://backend-js-production-b23093c8.up.railway.app";
 
 const ws = new WebSocket(WS_URL);
 
